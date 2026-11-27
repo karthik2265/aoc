@@ -12,7 +12,7 @@ kdb+ is a high-performance time-series database with a terse, array-oriented que
 aoc/
 ├── utils/
 │   └── aoc.q          # shared helpers (file I/O, string parsing, etc.)
-├── 2024/
+├── 2026/
 │   └── day01/
 │       ├── input.txt
 │       └── solution.q
@@ -22,7 +22,7 @@ aoc/
 ## Running a solution
 
 ```bash
-q 2024/day01/solution.q
+q 2026/day01/solution.q
 ```
 
 Or interactively:
@@ -30,14 +30,14 @@ Or interactively:
 ```bash
 q
 \l utils/aoc.q
-\l 2024/day01/solution.q
+\l 2026/day01/solution.q
 ```
 
 ## Solutions
 
 | Year | Day | Title | Stars |
 |------|-----|-------|-------|
-| 2024 | 01  | Historian Hysteria | ⭐⭐ |
+| 2026 | 01  | — | |
 
 ## Setup
 

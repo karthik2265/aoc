@@ -14,8 +14,3 @@ readInts:{`int$readLines x}
 
 // parse 2D grid from file (list of char lists)
 readGrid:{readLines x}
-
-// print part answers
-ans:{[day;p1;p2]
-  -1 "Day ",string[day]," | Part 1: ",string p1;
-  -1 "          | Part 2: ",string p2}
