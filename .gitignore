@@ -1,0 +1,6 @@
+# puzzle inputs (AoC asks you not to share these publicly)
+**/input.txt
+
+# kdb+ temp files
+*.log
+*.qdb
